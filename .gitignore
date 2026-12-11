@@ -1,0 +1,20 @@
+# Python / Backend
+backend/venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Node / Expo / Mobile
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+*.log
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
